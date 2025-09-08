@@ -1,0 +1,116 @@
+.top-container {
+    position: relative;
+}
+.top-background {
+    width: 100%;
+}
+.top-background img{
+    width: 100%;
+    object-fit: cover;
+}
+.top-logo {
+    position: absolute;
+    top: 0;
+}
+.top-text {
+    position: absolute;
+    bottom: 1em;
+    left:50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 2em;
+}
+.menu {
+    background-color: #FFFFE1;
+    padding-top:50px;
+}
+.menu-area-logo {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.suggest-menu {
+    margin-top:100px;
+    text-align: center;
+}
+
+.suggest-menu h2 {
+    font-size:2em;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+
+.suggest-menu h2::before,.suggest-menu h2::after {
+    content: "";
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+    background-image: url(./img/icon.png);
+    background-size: contain;
+    vertical-align: middle;
+}
+.suggest-menu-list {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 50px auto 0;
+}
+.suggest-menu-item {
+    width: calc(100%/3);
+    margin-left:10px;
+    margin-right:10px;
+}
+.suggest-menu-item img {
+    width: 100%;
+}
+.suggest-menu-item p {
+    font-size:1.5em;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+.takeout-menu {
+    margin-top:100px;
+    padding-bottom:100px;
+    text-align: center;
+}
+.takeout-menu h2 {
+    font-size:2em;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+.takeout-menu h2::before,.takeout-menu h2::after {
+    content: "";
+    display: inline-block;
+    width: 2em;
+    height: 2em;
+    background-image: url(./img/icon.png);
+    background-size: contain;
+    vertical-align: middle;
+}
+.takeout-menu-list {
+    width: 50%;
+    margin: 50px auto 0;
+}
+
+.takeout-menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: start;
+}
+
+.takeout-menu-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.takeout-menu-item img {
+    width: 35%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.takeout-menu-item p {
+    font-weight: 600;
+    font-size:2em;
+}
